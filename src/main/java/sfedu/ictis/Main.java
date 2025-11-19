@@ -96,7 +96,10 @@ public class Main {
         System.out.println();
         System.out.println("Options:");
         for (Command cmd : registry.values().stream().toList()) {
-            System.out.printf("  --%-14s %s%n", cmd.get(), cmd.getDescription());
+            if (cmd.getClass() == LengthCommand.class)
+                System.out.printf("  --%-14s arg <size>, %s%n", cmd.get(), cmd.getDescription());
+            else
+                System.out.printf("  --%-14s %s%n", cmd.get(), cmd.getDescription());
         }
         System.out.println();
         System.out.println("  --help, -h        Show this help message");
