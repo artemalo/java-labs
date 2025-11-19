@@ -1,5 +1,6 @@
 package sfedu.ictis;
 
+import org.apache.commons.lang3.RandomStringUtils;
 import sfedu.ictis.passwordGenerator.Command;
 import sfedu.ictis.passwordGenerator.CommandHandler;
 import sfedu.ictis.passwordGenerator.PasswordContext;
@@ -29,14 +30,32 @@ public class Main {
             parseArgs(args, handler);
 
             handler.executeAll(context);
-
+            String password = generatePassword(context);
+            System.out.println(password);
         } catch (Exception e) {
             System.out.println("Try: java -jar passwordgen.jar --help");
             throw new RuntimeException(e);
         }
     }
 
-    private static void parseArgs(String[] args, CommandHandler handler) throws Exception {
+    private static String generatePassword(PasswordContext context) {
+        StringBuilder allowedChars = new StringBuilder();
+
+        if (context.isUseUppercase()) allowedChars.append(UppercaseCommand.UPPERCASE);
+        if (context.isUseLowercase()) allowedChars.append(LowercaseCommand.LOWERCASE);
+        if (context.isUseDigits()) allowedChars.append(DigitsCommand.DIGITS);
+        if (context.isUseSeparators()) allowedChars.append(SeparatorsCommand.SEPARATORS);
+        if (context.isUseSpaces()) allowedChars.append(SpaceCommand.SPACE);
+        if (context.isUseSpecsymobl()) allowedChars.append(SpecsymbolCommand.SPECSYMBOL);
+
+        if (allowedChars.isEmpty()) {
+            throw new IllegalArgumentException("No character types selected");
+        }
+
+        return RandomStringUtils.random(context.getLength(), allowedChars.toString());
+    }
+
+    private static void parseArgs(String[] args, CommandHandler handler) {
         for (int i = 0; i < args.length; i++) {
             String arg = args[i];
 
