@@ -1,1 +1,12 @@
-sfedu\ictis\App.class
+sfedu\ictis\passwordGenerator\commands\SeparatorsCommand.class
+sfedu\ictis\passwordGenerator\Command.class
+sfedu\ictis\passwordGenerator\commands\SpecsymbolCommand.class
+sfedu\ictis\passwordGenerator\commands\DigitsCommand.class
+sfedu\ictis\passwordGenerator\commands\LengthCommand.class
+sfedu\ictis\Main.class
+sfedu\ictis\passwordGenerator\commands\UppercaseCommand.class
+sfedu\ictis\passwordGenerator\CommandHandler.class
+sfedu\ictis\passwordGenerator\commands\LowercaseCommand.class
+sfedu\ictis\passwordGenerator\commands\NoLowercaseCommand.class
+sfedu\ictis\passwordGenerator\commands\SpaceCommand.class
+sfedu\ictis\passwordGenerator\PasswordContext.class

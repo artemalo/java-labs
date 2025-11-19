@@ -95,6 +95,10 @@ public class Main {
         System.out.println("Usage: java -jar passwordgen.jar [options...]");
         System.out.println();
         System.out.println("Options:");
-
+        for (Command cmd : registry.values().stream().toList()) {
+            System.out.printf("  --%-14s %s%n", cmd.get(), cmd.getDescription());
+        }
+        System.out.println();
+        System.out.println("  --help, -h        Show this help message");
     }
 }

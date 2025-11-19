@@ -1,1 +1,12 @@
-D:\Desktop\Student\Java\Java 2\12 10.11\ex12\src\main\java\sfedu\ictis\App.java
+D:\Desktop\Student\Java\Java 2\12 10.11\ex12\src\main\java\sfedu\ictis\Main.java
+D:\Desktop\Student\Java\Java 2\12 10.11\ex12\src\main\java\sfedu\ictis\passwordGenerator\Command.java
+D:\Desktop\Student\Java\Java 2\12 10.11\ex12\src\main\java\sfedu\ictis\passwordGenerator\CommandHandler.java
+D:\Desktop\Student\Java\Java 2\12 10.11\ex12\src\main\java\sfedu\ictis\passwordGenerator\commands\DigitsCommand.java
+D:\Desktop\Student\Java\Java 2\12 10.11\ex12\src\main\java\sfedu\ictis\passwordGenerator\commands\LengthCommand.java
+D:\Desktop\Student\Java\Java 2\12 10.11\ex12\src\main\java\sfedu\ictis\passwordGenerator\commands\LowercaseCommand.java
+D:\Desktop\Student\Java\Java 2\12 10.11\ex12\src\main\java\sfedu\ictis\passwordGenerator\commands\NoLowercaseCommand.java
+D:\Desktop\Student\Java\Java 2\12 10.11\ex12\src\main\java\sfedu\ictis\passwordGenerator\commands\SeparatorsCommand.java
+D:\Desktop\Student\Java\Java 2\12 10.11\ex12\src\main\java\sfedu\ictis\passwordGenerator\commands\SpaceCommand.java
+D:\Desktop\Student\Java\Java 2\12 10.11\ex12\src\main\java\sfedu\ictis\passwordGenerator\commands\SpecsymbolCommand.java
+D:\Desktop\Student\Java\Java 2\12 10.11\ex12\src\main\java\sfedu\ictis\passwordGenerator\commands\UppercaseCommand.java
+D:\Desktop\Student\Java\Java 2\12 10.11\ex12\src\main\java\sfedu\ictis\passwordGenerator\PasswordContext.java
