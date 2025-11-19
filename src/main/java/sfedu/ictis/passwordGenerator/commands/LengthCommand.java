@@ -7,7 +7,7 @@ public record LengthCommand(int length) implements Command {
 
     @Override
     public void execute(PasswordContext context) {
-
+        context.setLength(length);
     }
 
     @Override

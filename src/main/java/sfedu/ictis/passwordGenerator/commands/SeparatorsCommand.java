@@ -4,11 +4,11 @@ import sfedu.ictis.passwordGenerator.Command;
 import sfedu.ictis.passwordGenerator.PasswordContext;
 
 public class SeparatorsCommand implements Command {
-    private static final String SEPARATORS = "-_";
+    public static final String SEPARATORS = "-_";
 
     @Override
     public void execute(PasswordContext context) {
-
+        context.setUseSeparators(true);
     }
 
     @Override

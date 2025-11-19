@@ -4,11 +4,11 @@ import sfedu.ictis.passwordGenerator.Command;
 import sfedu.ictis.passwordGenerator.PasswordContext;
 
 public class SpaceCommand implements Command {
-    private static final char SPACE = ' ';
+    public static final char SPACE = ' ';
 
     @Override
     public void execute(PasswordContext context) {
-
+        context.setUseSpaces(true);
     }
 
     @Override

@@ -4,11 +4,11 @@ import sfedu.ictis.passwordGenerator.Command;
 import sfedu.ictis.passwordGenerator.PasswordContext;
 
 public class SpecsymbolCommand implements Command {
-    private static final String SPECSYMBOL = "~!@#$%^&*()+";
+    public static final String SPECSYMBOL = "~!@#$%^&*()+";
 
     @Override
     public void execute(PasswordContext context) {
-
+        context.setUseSpecsymobl(true);
     }
 
     @Override
