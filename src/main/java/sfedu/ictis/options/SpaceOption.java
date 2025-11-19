@@ -1,8 +1,8 @@
-package sfedu.ictis.commands.args;
+package sfedu.ictis.options;
 
-import sfedu.ictis.commands.Arg;
+import sfedu.ictis.Option;
 
-public class Space implements Arg {
+public class SpaceOption implements Option {
     private static final char SPACE = ' ';
 
     @Override

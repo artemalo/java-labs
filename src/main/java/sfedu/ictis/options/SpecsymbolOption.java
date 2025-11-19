@@ -1,8 +1,8 @@
-package sfedu.ictis.commands.args;
+package sfedu.ictis.options;
 
-import sfedu.ictis.commands.Arg;
+import sfedu.ictis.Option;
 
-public class Specsymbol implements Arg {
+public class SpecsymbolOption implements Option {
     private static final String SPECSYMBOL = "~!@#$%^&*()+";
 
     @Override

@@ -1,8 +1,8 @@
-package sfedu.ictis.commands.args;
+package sfedu.ictis.options;
 
-import sfedu.ictis.commands.Arg;
+import sfedu.ictis.Option;
 
-public class Separators implements Arg {
+public class SeparatorsOption implements Option {
     private static final String SEPARATORS = "-_";
 
     @Override

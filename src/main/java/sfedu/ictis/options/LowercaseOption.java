@@ -1,8 +1,8 @@
-package sfedu.ictis.commands.args;
+package sfedu.ictis.options;
 
-import sfedu.ictis.commands.Arg;
+import sfedu.ictis.Option;
 
-public class Lowercase implements Arg {
+public class LowercaseOption implements Option {
     private static final String LOWERCASE = "abcdefghijklmnopqrstuvwxyz";
 
     @Override

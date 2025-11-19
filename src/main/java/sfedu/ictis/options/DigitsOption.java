@@ -1,8 +1,8 @@
-package sfedu.ictis.commands.args;
+package sfedu.ictis.options;
 
-import sfedu.ictis.commands.Arg;
+import sfedu.ictis.Option;
 
-public class Digits implements Arg {
+public class DigitsOption implements Option {
     private static final String DIGITS = "0123456789";
 
     @Override

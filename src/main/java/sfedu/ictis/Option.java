@@ -1,6 +1,6 @@
 package sfedu.ictis;
 
-public interface Command {
+public interface Option {
     void execute(String[] args);
     String getUsage();
     String getDescription();
